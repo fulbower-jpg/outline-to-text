@@ -1,3 +1,5 @@
+![Outline to Text for Illustrator](docs/preview.jpg)
+
 # Outline to Text for Illustrator
 
 Turn **outlined text back into live, editable text** in Adobe Illustrator. Select the outlined letters, click one button, and get editable text in the closest font you have installed.
